@@ -55,7 +55,7 @@ def guardar(fig, nombre):
 
 
 # ============================================================ 1. workflow of one replicate
-fig, ax = plt.subplots(figsize=(ANCHO, 2.25))
+fig, ax = plt.subplots(figsize=(ANCHO, 1.95))
 ax.set_xlim(0, 30)
 ax.set_ylim(0, 19.5)
 ax.axis('off')
@@ -99,7 +99,7 @@ guardar(fig, 'fig_a1_flujo.pdf')
 
 # ============================================================ 2. recovery by scenario
 T = pd.read_csv(D / 'v3_e5_tabla_principal.csv', encoding='utf-8-sig')
-fig, axs = plt.subplots(1, 2, figsize=(ANCHO, 1.85), sharey=True)
+fig, axs = plt.subplots(1, 2, figsize=(ANCHO, 1.65), sharey=True)
 for ax, frec in zip(axs, ['05', '10']):
     esc = [f'M{k}_p{frec}' for k in (1, 2, 3)]
     x = np.arange(3)
@@ -155,7 +155,7 @@ for lin in (TEX / 'tab_e6_backtesting.tex').read_text(encoding='utf-8').splitlin
     rr = [float(v.replace(',', '.')) for v in cel[3:7]]
     filas.append(dict(mec=mec, corte=cel[1], n=n, **dict(zip(MOD, rr))))
 B = pd.DataFrame(filas)
-fig, axs = plt.subplots(1, 3, figsize=(ANCHO, 1.65), sharey=True)
+fig, axs = plt.subplots(1, 3, figsize=(ANCHO, 1.55), sharey=True)
 for ax, mc in zip(axs, ['M1', 'M2', 'M3']):
     b = B[B.mec == mc]
     for m in MOD:
@@ -191,7 +191,7 @@ def valor(mc, v, m):
     return base.loc[(f'{mc}_p05', m)] if v == 'base' else sens.loc[(f'{mc}_{v}', m)]
 
 
-fig, axs = plt.subplots(2, 2, figsize=(ANCHO, 2.9), sharey='row')
+fig, axs = plt.subplots(2, 2, figsize=(ANCHO, 2.35), sharey='row')
 for i, mc in enumerate(['M2', 'M3']):
     for j, (vs, xs_, xl) in enumerate([(['nl25_auc72', 'base', 'nl75_auc72'], [25, 50, 75],
                                         'Non-linear share of the index (%)'),

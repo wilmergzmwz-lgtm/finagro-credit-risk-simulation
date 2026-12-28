@@ -69,9 +69,11 @@ Scripts are in `paquete_reproducible/codigo/` and their outputs in `paquete_repr
 | Audit of the response variable (Sec. II-C) | `a1_auditoria_datos.py`, `a2_auditoria_reglas.py`, `a3_auditoria_muestra.py` | `auditoria_*.csv` |
 | Data and population (Sec. III-B) | `b1_base.py`, `b2_diccionario.py` | `v3_e3_base.parquet`, `v3_e3_flujo.csv` |
 | Generator, Tables I and II | `b3_generador.py` | `v3_e4_generador.json`, `v3_e4_diagnosticos.csv` |
-| Pilot and frozen configurations | `b4_piloto.py` | `v3_e4_config_congelada.json` |
+| Pilot and frozen configurations, Table III | `b4_piloto.py` | `v3_e4_config_congelada.json` |
 | Final replicates (100 × 6 scenarios × 4 models) | `b5_replicas.py` | `v3_e5_metricas.csv` |
-| Table III, Figs. 2 and 3, Monte Carlo errors | `b6_analisis.py` | `v3_e5_tabla_principal.csv`, `v3_e5_diferencias.csv`, `v3_e5_calibracion.csv` |
+| Tables IV and V, Figs. 2 and 3, Monte Carlo errors | `b6_analisis.py` | `v3_e5_tabla_principal.csv`, `v3_e5_diferencias.csv`, `v3_e5_calibracion.csv` |
+| Average precision and top-5% capture | `c5_prauc.py` | `v3_e6_prauc.csv` |
+| Permutation importance | `c2_diagnostico.py` | `v3_e6_diag_importancia.csv` |
 | Expanding-window validation and random split, Fig. 4 | `c3_temporal.py` | `v3_e6_temporal.csv` |
 | Sensitivity analysis, Fig. 5 | `c4_sensibilidad.py` | `v3_e6_sens_metricas.csv` |
 
