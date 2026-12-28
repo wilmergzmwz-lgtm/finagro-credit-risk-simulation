@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Outputs regenerated when the scripts run
+paquete_reproducible/resultados/
+
+# Raw FINAGRO files (about 8 GB, downloaded separately)
+paquete_reproducible/datos_finagro/*
+!paquete_reproducible/datos_finagro/LEEME.txt
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini

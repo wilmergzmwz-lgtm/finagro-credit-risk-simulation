@@ -1,0 +1,161 @@
+﻿caso,estrato,peso,trimestre_orig,plazo,cuotas,periodo_gracia,obs,completo,R0,R1,R2,mora_max,mora_max_rec,mora_max_venc,p_reg,con_reinicio,clase,motivo
+A-1,A,1116.7,2023Q1,46,4,0,7,True,1,0,0,255.0,0.0,0.0,12,True,ED,ED: reinicio del contador; sin atraso con pendientes
+A-2,A,1116.7,2023Q4,36,36,0,4,False,1,0,0,90.0,0.0,0.0,1,True,ED,ED: reinicio del contador; sin atraso con pendientes; pago observado
+A-3,A,1116.7,2023Q4,36,12,0,7,True,1,0,0,120.0,0.0,0.0,3,True,ED,ED: reinicio del contador; sin atraso con pendientes; pago observado
+A-4,A,1116.7,2023Q1,93,17,10,7,True,1,0,0,465.88235294117646,0.0,0.0,4,True,ED,ED: reinicio del contador; sin atraso con pendientes; pago observado
+A-5,A,1116.7,2023Q1,36,6,0,5,False,1,0,0,270.0,0.0,0.0,6,True,ED,ED: reinicio del contador; sin atraso con pendientes; pago observado
+A-6,A,1116.7,2023Q2,84,29,4,5,False,1,0,0,246.20689655172416,0.0,0.0,2,True,ED,ED: reinicio del contador; sin atraso con pendientes; pago observado
+A-7,A,1116.7,2023Q2,60,10,0,7,True,1,0,0,450.0,0.0,0.0,6,True,ED,ED: reinicio del contador; sin atraso con pendientes; pago observado
+A-8,A,1116.7,2023Q2,72,24,2,7,True,1,0,0,540.0,0.0,0.0,3,True,ED,ED: reinicio del contador; sin atraso con pendientes; pago observado
+A-9,A,1116.7,2023Q3,72,12,0,6,False,1,0,0,330.0,0.0,0.0,6,True,ED,ED: reinicio del contador; sin atraso con pendientes; pago observado
+A-10,A,1116.7,2023Q3,130,22,4,7,True,1,0,0,392.7272727272727,0.0,0.0,6,True,ED,ED: reinicio del contador; sin atraso con pendientes; pago observado
+A-11,A,1116.7,2023Q3,36,12,0,7,True,1,0,0,480.0,0.0,0.0,3,True,ED,ED: reinicio del contador; sin atraso con pendientes; pago observado
+A-12,A,1116.7,2023Q4,92,15,9,7,True,1,0,0,416.0,0.0,0.0,6,True,ED,ED: reinicio del contador; sin atraso con pendientes; pago observado
+A-13,A,1116.7,2023Q4,36,6,0,7,True,1,0,0,390.0,0.0,0.0,6,True,ED,ED: reinicio del contador; sin atraso con pendientes; pago observado
+A-14,A,1116.7,2023Q4,70,12,7,7,True,1,0,0,455.00000000000006,0.0,0.0,6,True,ED,ED: reinicio del contador; sin atraso con pendientes; pago observado
+A-15,A,1116.7,2023Q4,72,12,8,7,True,1,0,0,270.0,0.0,0.0,6,True,ED,ED: reinicio del contador; sin atraso con pendientes; pago observado
+A-16,A,1116.7,2024Q1,87,15,9,7,True,1,0,0,366.0,0.0,0.0,6,True,ED,ED: reinicio del contador; sin atraso con pendientes; pago observado
+A-17,A,1116.7,2024Q1,36,6,0,5,False,1,0,0,270.0,0.0,0.0,6,True,ED,ED: reinicio del contador; sin atraso con pendientes; pago observado
+A-18,A,1116.7,2024Q2,72,12,0,7,True,1,0,0,150.0,0.0,0.0,6,True,ED,ED: reinicio del contador; sin atraso con pendientes; pago observado
+A-19,A,1116.7,2024Q2,74,12,7,7,True,1,0,0,384.99999999999994,24.999999999999993,0.0,6,True,ED,ED: reinicio del contador; sin atraso con pendientes; pago observado
+A-20,A,1116.7,2024Q3,72,12,2,7,True,1,0,0,300.0,0.0,0.0,6,True,ED,ED: reinicio del contador; sin atraso con pendientes; pago observado
+B-1,B,141.95,2023Q3,60,55,1,4,False,1,1,0,117.27272727272728,117.27272727272728,0.0,1,False,IN,IN-cal: el atraso depende del calendario contractual no observado (tramos)
+B-2,B,141.95,2023Q1,89,14,7,7,True,1,0,0,218.57142857142858,49.2857142857143,0.0,6,False,ED,ED: baja de cuotas reportadas; sin atraso con pendientes; pago observado
+B-3,B,141.95,2023Q1,84,13,1,7,True,1,1,0,136.15384615384616,136.15384615384616,0.0,6,False,IN,IN-cal: el atraso depende del calendario contractual no observado (tramos)
+B-4,B,141.95,2023Q2,55,9,6,7,True,1,0,0,113.33333333333336,0.0,0.0,6,False,ED,ED: baja de cuotas reportadas; sin atraso con pendientes; pago observado
+B-5,B,141.95,2023Q3,72,11,7,7,True,1,1,0,133.63636363636363,133.63636363636363,0.0,6,False,IN,IN-cal: el atraso depende del calendario contractual no observado (tramos)
+B-6,B,141.95,2023Q3,72,11,1,7,True,1,1,0,103.63636363636363,103.63636363636363,0.0,6,False,IN,IN-cal: el atraso depende del calendario contractual no observado (tramos)
+B-7,B,141.95,2023Q3,64,10,5,7,True,1,1,0,107.99999999999999,107.99999999999999,0.0,6,False,IN,IN-cal: el atraso depende del calendario contractual no observado (tramos)
+B-8,B,141.95,2023Q4,68,11,7,7,True,1,0,0,139.0909090909091,0.0,0.0,6,False,ED,ED: baja de cuotas reportadas; sin atraso con pendientes; pago observado
+B-9,B,141.95,2023Q4,92,15,9,7,True,1,0,0,141.99999999999997,0.0,0.0,6,False,ED,ED: baja de cuotas reportadas; sin atraso con pendientes; pago observado
+B-10,B,141.95,2023Q4,96,15,1,7,True,1,1,0,107.99999999999999,107.99999999999999,0.0,6,False,IN,IN-cal: el atraso depende del calendario contractual no observado (tramos)
+B-11,B,141.95,2024Q1,71,11,7,7,True,1,1,0,122.72727272727275,122.72727272727275,0.0,6,False,IN,IN-cal: el atraso depende del calendario contractual no observado (tramos)
+B-12,B,141.95,2024Q1,84,13,1,7,True,1,1,0,106.15384615384615,106.15384615384615,0.0,6,False,IN,IN-cal: el atraso depende del calendario contractual no observado (tramos)
+B-13,B,141.95,2024Q1,70,11,7,7,True,1,1,0,98.1818181818182,98.1818181818182,0.0,6,False,IN,IN-cal: el atraso depende del calendario contractual no observado (tramos)
+B-14,B,141.95,2024Q1,82,13,8,7,True,1,1,0,101.53846153846155,101.53846153846155,0.0,6,False,IN,IN-cal: el atraso depende del calendario contractual no observado (tramos)
+B-15,B,141.95,2024Q1,94,15,9,7,True,1,1,0,104.0,104.0,0.0,6,False,IN,IN-cal: el atraso depende del calendario contractual no observado (tramos)
+B-16,B,141.95,2024Q2,84,13,1,7,True,1,1,0,136.15384615384616,136.15384615384616,0.0,6,False,IN,IN-cal: el atraso depende del calendario contractual no observado (tramos)
+B-17,B,141.95,2024Q3,83,13,8,7,True,1,1,0,138.46153846153845,138.46153846153845,0.0,6,False,IN,IN-cal: el atraso depende del calendario contractual no observado (tramos)
+B-18,B,141.95,2024Q3,83,13,8,7,True,1,1,0,138.46153846153845,138.46153846153845,0.0,6,False,IN,IN-cal: el atraso depende del calendario contractual no observado (tramos)
+B-19,B,141.95,2024Q3,53,8,4,7,True,1,1,0,131.25,131.25,0.0,6,False,IN,IN-cal: el atraso depende del calendario contractual no observado (tramos)
+B-20,B,141.95,2024Q3,93,15,9,7,True,1,0,0,168.0,84.0,0.0,6,False,ED,ED: baja de cuotas reportadas; sin atraso con pendientes; pago observado
+C-1,C,180.35,2023Q2,60,10,0,7,True,1,0,0,120.0,0.0,0.0,6,False,ED,ED: baja de cuotas reportadas; sin atraso con pendientes; pago observado
+C-2,C,180.35,2023Q2,60,10,0,7,True,1,0,0,120.0,0.0,0.0,6,False,ED,ED: baja de cuotas reportadas; sin atraso con pendientes; pago observado
+C-3,C,180.35,2023Q1,96,16,2,6,False,1,0,0,150.0,0.0,0.0,6,False,ED,ED: baja de cuotas reportadas; sin atraso con pendientes; pago observado
+C-4,C,180.35,2023Q1,36,6,0,6,False,1,0,0,150.0,0.0,0.0,6,False,ED,ED: baja de cuotas reportadas; sin atraso con pendientes; pago observado
+C-5,C,180.35,2023Q1,60,10,0,6,False,1,0,0,120.0,0.0,0.0,6,False,ED,ED: baja de cuotas reportadas; sin atraso con pendientes; pago observado
+C-6,C,180.35,2023Q3,36,6,0,6,False,1,0,0,120.0,0.0,0.0,6,False,ED,ED: baja de cuotas reportadas; sin atraso con pendientes; pago observado
+C-7,C,180.35,2023Q3,36,6,0,5,False,1,0,0,90.0,0.0,0.0,6,False,ED,ED: baja de cuotas reportadas; sin atraso con pendientes; pago observado
+C-8,C,180.35,2023Q3,36,6,0,6,False,1,0,0,90.0,0.0,0.0,6,False,ED,ED: baja de cuotas reportadas; sin atraso con pendientes; pago observado
+C-9,C,180.35,2023Q4,72,12,2,7,True,1,0,0,150.0,0.0,0.0,6,False,ED,ED: baja de cuotas reportadas; sin atraso con pendientes; pago observado
+C-10,C,180.35,2023Q4,96,16,2,7,True,1,0,0,120.0,0.0,0.0,6,False,ED,ED: baja de cuotas reportadas; sin atraso con pendientes; pago observado
+C-11,C,180.35,2023Q4,96,16,2,6,False,1,0,0,120.0,0.0,0.0,6,False,ED,ED: baja de cuotas reportadas; sin atraso con pendientes; pago observado
+C-12,C,180.35,2023Q4,60,10,0,7,True,1,0,0,120.0,0.0,0.0,6,False,ED,ED: baja de cuotas reportadas; sin atraso con pendientes; pago observado
+C-13,C,180.35,2023Q4,60,10,0,7,True,1,0,0,90.0,0.0,0.0,6,False,ED,ED: baja de cuotas reportadas; sin atraso con pendientes; pago observado
+C-14,C,180.35,2023Q4,36,6,0,5,False,1,0,0,90.0,0.0,0.0,6,False,ED,ED: baja de cuotas reportadas; sin atraso con pendientes; pago observado
+C-15,C,180.35,2024Q1,77,11,6,7,True,1,1,0,210.0,210.0,0.0,6,False,IN,IN-cal: el atraso depende del calendario contractual no observado (tramos)
+C-16,C,180.35,2024Q2,72,12,2,7,True,1,0,0,120.0,0.0,0.0,6,False,ED,ED: baja de cuotas reportadas; sin atraso con pendientes; pago observado
+C-17,C,180.35,2024Q3,60,10,2,6,False,1,0,0,120.0,0.0,0.0,6,False,ED,ED: baja de cuotas reportadas; sin atraso con pendientes; pago observado
+C-18,C,180.35,2024Q3,36,6,0,6,False,1,0,0,120.0,0.0,0.0,6,False,ED,ED: baja de cuotas reportadas; sin atraso con pendientes; pago observado
+C-19,C,180.35,2024Q3,63,9,4,7,True,1,1,0,210.0,150.0,0.0,6,False,IN,IN-cal: el atraso depende del calendario contractual no observado (tramos)
+C-20,C,180.35,2024Q3,72,12,2,7,True,1,0,0,90.0,0.0,0.0,6,False,ED,ED: baja de cuotas reportadas; sin atraso con pendientes; pago observado
+D-1,D,12.45,2023Q1,36,36,12,6,False,1,1,1,300.0,150.0,150.0,1,True,IN,IN-mod: aumenta el plazo o las pendientes (posible reestructuracion)
+D-2,D,12.45,2023Q1,36,36,0,7,True,1,1,1,150.0,150.0,150.0,1,False,IN,IN-mod: aumenta el plazo o las pendientes (posible reestructuracion)
+D-3,D,12.45,2023Q1,36,6,0,5,False,1,1,1,270.0,180.0,180.0,6,True,IN,IN-mod: aumenta el plazo o las pendientes (posible reestructuracion)
+D-4,D,12.45,2023Q2,36,36,0,7,True,1,1,1,540.0,90.0,90.0,1,True,IN,IN-mod: aumenta el plazo o las pendientes (posible reestructuracion)
+D-5,D,12.45,2023Q2,60,60,0,7,True,1,1,1,420.0,150.0,150.0,1,True,IN,IN-mod: aumenta el plazo o las pendientes (posible reestructuracion)
+D-6,D,12.45,2023Q2,36,36,0,7,True,1,1,1,330.0,150.0,150.0,1,True,IN,IN-mod: aumenta el plazo o las pendientes (posible reestructuracion)
+D-7,D,12.45,2023Q2,36,36,0,7,True,1,1,1,510.0,600.0,870.0,1,True,IN,IN-mod: aumenta el plazo o las pendientes (posible reestructuracion)
+D-8,D,12.45,2023Q3,60,10,0,7,True,1,1,1,150.0,150.0,150.0,6,True,IN,IN-mod: aumenta el plazo o las pendientes (posible reestructuracion)
+D-9,D,12.45,2023Q3,36,36,0,7,True,1,1,1,330.0,150.0,150.0,1,True,IN,IN-mod: aumenta el plazo o las pendientes (posible reestructuracion)
+D-10,D,12.45,2023Q3,48,48,2,7,True,1,1,1,210.0,150.0,150.0,1,True,IN,IN-mod: aumenta el plazo o las pendientes (posible reestructuracion)
+D-11,D,12.45,2023Q4,84,84,6,7,True,1,1,1,540.0,330.0,330.0,1,True,IN,IN-mod: aumenta el plazo o las pendientes (posible reestructuracion)
+D-12,D,12.45,2023Q2,84,14,2,7,True,1,1,1,240.0,240.0,240.0,6,True,IN,IN-mod: aumenta el plazo o las pendientes (posible reestructuracion)
+D-13,D,12.45,2024Q1,60,10,2,7,True,1,1,1,150.0,150.0,150.0,6,True,IN,IN-mod: aumenta el plazo o las pendientes (posible reestructuracion)
+D-14,D,12.45,2024Q1,48,48,0,7,True,1,1,1,420.0,330.0,330.0,1,True,IN,IN-mod: aumenta el plazo o las pendientes (posible reestructuracion)
+D-15,D,12.45,2024Q1,60,10,0,7,True,1,1,1,270.0,450.0,450.0,6,True,IN,IN-mod: aumenta el plazo o las pendientes (posible reestructuracion)
+D-16,D,12.45,2024Q2,60,60,0,7,True,1,1,1,150.0,570.0,690.0,1,True,IN,IN-mod: aumenta el plazo o las pendientes (posible reestructuracion)
+D-17,D,12.45,2024Q2,72,72,0,7,True,1,1,1,450.0,150.0,150.0,1,True,IN,IN-mod: aumenta el plazo o las pendientes (posible reestructuracion)
+D-18,D,12.45,2024Q3,48,48,0,7,True,1,1,1,300.0,330.0,360.0,1,True,IN,IN-mod: aumenta el plazo o las pendientes (posible reestructuracion)
+D-19,D,12.45,2024Q3,36,36,0,7,True,1,1,1,510.0,150.0,150.0,1,True,IN,IN-mod: aumenta el plazo o las pendientes (posible reestructuracion)
+D-20,D,12.45,2024Q3,60,10,0,7,True,1,1,1,300.0,390.0,660.0,6,True,IN,IN-mod: aumenta el plazo o las pendientes (posible reestructuracion)
+E-1,E,3.1,2023Q1,36,36,0,4,False,0,1,1,30.0,120.0,120.0,1,False,IN,IN-mod: aumenta el plazo o las pendientes (posible reestructuracion)
+E-2,E,3.1,2023Q2,36,36,0,4,False,0,1,1,30.0,120.0,120.0,1,False,IN,IN-mod: aumenta el plazo o las pendientes (posible reestructuracion)
+E-3,E,3.1,2023Q2,36,3,0,7,True,0,1,1,0.0,210.0,210.0,12,False,ED,ED: pago observado despues del vencimiento calculado (cambia el registro de cuotas)
+E-4,E,3.1,2023Q2,36,3,0,7,True,0,1,1,0.0,210.0,210.0,12,False,ED,ED: pago observado despues del vencimiento calculado (cambia el registro de cuotas)
+E-5,E,3.1,2023Q2,36,36,0,5,False,0,1,1,60.0,180.0,180.0,1,False,IN,IN-mod: aumenta el plazo o las pendientes (posible reestructuracion)
+E-6,E,3.1,2023Q2,36,36,0,4,False,0,1,1,0.0,150.0,150.0,1,False,IN,IN-mod: aumenta el plazo o las pendientes (posible reestructuracion)
+E-7,E,3.1,2023Q3,60,10,0,7,True,0,1,1,0.0,90.0,90.0,6,False,IN,IN-mod: aumenta el plazo o las pendientes (posible reestructuracion)
+E-8,E,3.1,2023Q4,36,36,0,6,False,0,1,1,0.0,150.0,150.0,1,False,IN,IN-mod: aumenta el plazo o las pendientes (posible reestructuracion)
+E-9,E,3.1,2023Q4,36,6,0,7,True,0,1,1,0.0,420.0,4920.0,6,False,IN,IN-inc: cuotas del desembolso nulas o distintas de las del primer corte
+E-10,E,3.1,2023Q4,60,10,0,7,True,0,1,1,0.0,90.0,90.0,6,False,IN,IN-mod: aumenta el plazo o las pendientes (posible reestructuracion)
+E-11,E,3.1,2023Q4,80,80,0,7,True,0,1,1,0.0,480.0,480.0,1,False,IN,IN-mod: aumenta el plazo o las pendientes (posible reestructuracion)
+E-12,E,3.1,2023Q4,36,36,0,7,True,0,1,1,60.0,330.0,330.0,1,False,IN,IN-mod: aumenta el plazo o las pendientes (posible reestructuracion)
+E-13,E,3.1,2023Q3,36,1,0,7,True,0,0,1,0.0,0.0,270.0,12,False,IN,IN-mod: aumenta el plazo o las pendientes (posible reestructuracion)
+E-14,E,3.1,2024Q1,98,9,2,5,False,0,1,1,33.33333333333332,123.33333333333331,3180.0,12,True,IN,IN-mod: aumenta el plazo o las pendientes (posible reestructuracion)
+E-15,E,3.1,2024Q3,36,6,0,7,True,0,1,1,0.0,420.0,960.0,6,False,IN,IN-inc: cuotas del desembolso nulas o distintas de las del primer corte
+E-16,E,3.1,2024Q3,48,0,0,7,True,0,0,1,0.0,0.0,15150.0,12,False,IN,IN-inc: cuotas del desembolso nulas o distintas de las del primer corte
+E-17,E,3.1,2024Q3,37,36,0,7,True,0,1,1,87.50000000000001,599.1666666666666,660.0,1,True,IN,IN-mod: aumenta el plazo o las pendientes (posible reestructuracion)
+E-18,E,3.1,2024Q1,36,6,0,7,True,0,1,1,0.0,420.0,870.0,6,False,IN,IN-mod: aumenta el plazo o las pendientes (posible reestructuracion)
+E-19,E,3.1,2024Q2,84,14,2,7,True,0,1,1,0.0,270.0,270.0,6,True,IN,IN-mod: aumenta el plazo o las pendientes (posible reestructuracion)
+E-20,E,3.1,2024Q3,84,14,0,4,False,0,1,1,0.0,180.0,540.0,6,True,IN,IN-mod: aumenta el plazo o las pendientes (posible reestructuracion)
+F-1,F,2500.05,2023Q2,60,60,0,2,False,0,0,0,0.0,0.0,0.0,1,False,IN,IN-obs: sin vencimientos observados o salida temprana
+F-2,F,2500.05,2023Q1,36,6,3,2,False,0,0,0,0.0,0.0,0.0,6,False,IN,IN-obs: sin vencimientos observados o salida temprana
+F-3,F,2500.05,2023Q1,95,15,9,4,False,0,0,0,50.00000000000001,50.00000000000001,0.0,6,False,SA,"SA: vencimientos observados con pendientes que bajan, sin atraso de 90 dias"
+F-4,F,2500.05,2023Q1,60,10,2,6,False,0,0,0,30.0,0.0,0.0,6,False,SA,"SA: vencimientos observados con pendientes que bajan, sin atraso de 90 dias"
+F-5,F,2500.05,2023Q3,36,6,0,6,False,0,0,0,0.0,0.0,0.0,6,False,SA,"SA: vencimientos observados con pendientes que bajan, sin atraso de 90 dias"
+F-6,F,2500.05,2023Q3,36,6,1,3,False,0,0,0,0.0,0.0,0.0,6,False,SA,"SA: vencimientos observados con pendientes que bajan, sin atraso de 90 dias"
+F-7,F,2500.05,2023Q4,60,60,15,6,False,0,0,0,0.0,0.0,0.0,1,False,SA,"SA: vencimientos observados con pendientes que bajan, sin atraso de 90 dias"
+F-8,F,2500.05,2024Q2,36,36,0,4,False,0,0,0,0.0,0.0,0.0,1,False,SA,"SA: vencimientos observados con pendientes que bajan, sin atraso de 90 dias"
+F-9,F,2500.05,2024Q3,36,36,0,6,False,0,0,0,0.0,0.0,0.0,1,False,SA,"SA: vencimientos observados con pendientes que bajan, sin atraso de 90 dias"
+F-10,F,2500.05,2024Q1,96,16,2,6,False,0,0,0,0.0,0.0,0.0,6,False,SA,"SA: vencimientos observados con pendientes que bajan, sin atraso de 90 dias"
+F-11,F,2500.05,2024Q1,36,6,1,3,False,0,0,0,0.0,0.0,0.0,6,False,SA,"SA: vencimientos observados con pendientes que bajan, sin atraso de 90 dias"
+F-12,F,2500.05,2024Q2,36,6,0,5,False,0,0,0,0.0,0.0,0.0,6,False,SA,"SA: vencimientos observados con pendientes que bajan, sin atraso de 90 dias"
+F-13,F,2500.05,2024Q2,60,10,0,4,False,0,0,0,0.0,0.0,0.0,6,False,SA,"SA: vencimientos observados con pendientes que bajan, sin atraso de 90 dias"
+F-14,F,2500.05,2024Q2,72,12,0,3,False,0,0,0,0.0,0.0,0.0,6,False,SA,"SA: vencimientos observados con pendientes que bajan, sin atraso de 90 dias"
+F-15,F,2500.05,2024Q2,73,12,7,4,False,0,0,0,0.0,0.0,0.0,6,False,SA,"SA: vencimientos observados con pendientes que bajan, sin atraso de 90 dias"
+F-16,F,2500.05,2024Q2,79,13,7,3,False,0,0,0,0.0,0.0,0.0,6,False,SA,"SA: vencimientos observados con pendientes que bajan, sin atraso de 90 dias"
+F-17,F,2500.05,2024Q2,79,13,7,6,False,0,0,0,0.0,0.0,0.0,6,False,SA,"SA: vencimientos observados con pendientes que bajan, sin atraso de 90 dias"
+F-18,F,2500.05,2024Q3,36,12,0,1,False,0,0,0,0.0,0.0,0.0,3,False,IN,IN-obs: sin vencimientos observados o salida temprana
+F-19,F,2500.05,2024Q3,72,12,0,4,False,0,0,0,0.0,0.0,0.0,6,False,SA,"SA: vencimientos observados con pendientes que bajan, sin atraso de 90 dias"
+F-20,F,2500.05,2024Q3,72,12,0,3,False,0,0,0,0.0,0.0,0.0,6,False,SA,"SA: vencimientos observados con pendientes que bajan, sin atraso de 90 dias"
+G-1,G,16354.8,2023Q1,36,6,0,7,True,0,0,0,0.0,0.0,0.0,6,False,SA,"SA: vencimientos observados con pendientes que bajan, sin atraso de 90 dias"
+G-2,G,16354.8,2023Q2,60,10,2,7,True,0,0,0,0.0,0.0,0.0,6,False,SA,"SA: vencimientos observados con pendientes que bajan, sin atraso de 90 dias"
+G-3,G,16354.8,2023Q3,36,6,0,7,True,0,0,0,0.0,0.0,0.0,6,False,SA,"SA: vencimientos observados con pendientes que bajan, sin atraso de 90 dias"
+G-4,G,16354.8,2023Q4,60,10,2,7,True,0,0,0,0.0,0.0,0.0,6,False,SA,"SA: vencimientos observados con pendientes que bajan, sin atraso de 90 dias"
+G-5,G,16354.8,2023Q4,86,15,9,7,True,0,0,0,0.0,0.0,0.0,6,False,SA,"SA: vencimientos observados con pendientes que bajan, sin atraso de 90 dias"
+G-6,G,16354.8,2023Q4,36,6,0,7,True,0,0,0,0.0,0.0,0.0,6,False,SA,"SA: vencimientos observados con pendientes que bajan, sin atraso de 90 dias"
+G-7,G,16354.8,2023Q4,72,12,2,7,True,0,0,0,0.0,0.0,0.0,6,False,SA,"SA: vencimientos observados con pendientes que bajan, sin atraso de 90 dias"
+G-8,G,16354.8,2024Q3,36,36,0,7,True,0,0,0,0.0,0.0,0.0,1,False,SA,"SA: vencimientos observados con pendientes que bajan, sin atraso de 90 dias"
+G-9,G,16354.8,2024Q1,83,14,9,7,True,0,0,0,0.0,0.0,0.0,6,False,SA,"SA: vencimientos observados con pendientes que bajan, sin atraso de 90 dias"
+G-10,G,16354.8,2024Q1,72,12,2,7,True,0,0,0,0.0,0.0,0.0,6,False,SA,"SA: vencimientos observados con pendientes que bajan, sin atraso de 90 dias"
+G-11,G,16354.8,2024Q1,82,13,8,7,True,0,0,0,20.769230769230774,20.769230769230774,0.0,6,False,SA,"SA: vencimientos observados con pendientes que bajan, sin atraso de 90 dias"
+G-12,G,16354.8,2024Q1,75,12,7,7,True,0,0,0,0.0,0.0,0.0,6,False,SA,"SA: vencimientos observados con pendientes que bajan, sin atraso de 90 dias"
+G-13,G,16354.8,2024Q2,67,11,6,7,True,0,0,0,0.0,0.0,0.0,6,False,SA,"SA: vencimientos observados con pendientes que bajan, sin atraso de 90 dias"
+G-14,G,16354.8,2024Q2,144,24,8,7,True,0,0,0,0.0,0.0,0.0,6,False,SA,"SA: vencimientos observados con pendientes que bajan, sin atraso de 90 dias"
+G-15,G,16354.8,2024Q2,36,6,0,7,True,0,0,0,0.0,0.0,0.0,6,False,SA,"SA: vencimientos observados con pendientes que bajan, sin atraso de 90 dias"
+G-16,G,16354.8,2024Q2,78,13,8,7,True,0,0,0,0.0,0.0,0.0,6,False,SA,"SA: vencimientos observados con pendientes que bajan, sin atraso de 90 dias"
+G-17,G,16354.8,2024Q3,60,10,5,7,True,0,0,0,0.0,0.0,0.0,6,False,SA,"SA: vencimientos observados con pendientes que bajan, sin atraso de 90 dias"
+G-18,G,16354.8,2024Q3,77,12,7,7,True,0,1,0,0.0,137.5,0.0,6,False,IN,IN-cal: el atraso depende del calendario contractual no observado (tramos)
+G-19,G,16354.8,2024Q3,60,10,0,7,True,0,0,0,0.0,0.0,0.0,6,False,SA,"SA: vencimientos observados con pendientes que bajan, sin atraso de 90 dias"
+G-20,G,16354.8,2024Q3,96,16,2,7,True,0,0,0,0.0,0.0,0.0,6,False,SA,"SA: vencimientos observados con pendientes que bajan, sin atraso de 90 dias"
+H-1,H,,2023Q1,36,6,0,6,False,0,0,0,60.0,0.0,0.0,6,False,SA,"SA: vencimientos observados con pendientes que bajan, sin atraso de 90 dias"
+H-2,H,,2023Q1,36,12,0,5,False,1,0,0,120.0,0.0,0.0,3,True,ED,ED: reinicio del contador; sin atraso con pendientes; pago observado
+H-3,H,,2023Q1,81,13,8,7,True,0,0,0,83.07692307692308,83.07692307692308,0.0,6,False,SA,"SA: vencimientos observados con pendientes que bajan, sin atraso de 90 dias"
+H-4,H,,2023Q1,87,14,8,7,True,0,0,0,83.57142857142857,83.57142857142857,0.0,6,False,SA,"SA: vencimientos observados con pendientes que bajan, sin atraso de 90 dias"
+H-5,H,,2023Q2,84,14,2,5,False,0,0,0,60.0,0.0,0.0,6,False,SA,"SA: vencimientos observados con pendientes que bajan, sin atraso de 90 dias"
+H-6,H,,2023Q2,72,12,2,5,False,0,0,0,60.0,0.0,0.0,6,False,SA,"SA: vencimientos observados con pendientes que bajan, sin atraso de 90 dias"
+H-7,H,,2023Q2,84,13,1,7,True,1,1,0,106.15384615384615,106.15384615384615,0.0,6,False,IN,IN-cal: el atraso depende del calendario contractual no observado (tramos)
+H-8,H,,2023Q3,84,13,1,7,True,1,1,0,106.15384615384615,106.15384615384615,0.0,6,False,IN,IN-cal: el atraso depende del calendario contractual no observado (tramos)
+H-9,H,,2023Q3,70,11,7,7,True,0,0,0,79.0909090909091,79.0909090909091,0.0,6,False,SA,"SA: vencimientos observados con pendientes que bajan, sin atraso de 90 dias"
+H-10,H,,2023Q4,72,12,2,7,True,0,0,0,60.0,0.0,0.0,6,False,SA,"SA: vencimientos observados con pendientes que bajan, sin atraso de 90 dias"
+H-11,H,,2023Q4,84,14,9,6,False,1,0,0,120.0,0.0,0.0,6,False,ED,ED: baja de cuotas reportadas; sin atraso con pendientes; pago observado
+H-12,H,,2023Q4,84,13,1,7,True,1,1,0,106.15384615384615,106.15384615384615,0.0,6,False,IN,IN-cal: el atraso depende del calendario contractual no observado (tramos)
+H-13,H,,2023Q4,96,15,3,7,True,0,0,0,77.99999999999999,77.99999999999999,0.0,6,False,SA,"SA: vencimientos observados con pendientes que bajan, sin atraso de 90 dias"
+H-14,H,,2023Q4,84,13,1,7,True,0,0,0,76.15384615384615,76.15384615384615,0.0,6,False,SA,"SA: vencimientos observados con pendientes que bajan, sin atraso de 90 dias"
+H-15,H,,2023Q4,84,13,8,7,True,0,0,0,76.15384615384615,76.15384615384615,0.0,6,False,SA,"SA: vencimientos observados con pendientes que bajan, sin atraso de 90 dias"
+H-16,H,,2024Q1,72,11,1,7,True,1,1,0,103.63636363636363,103.63636363636363,0.0,6,False,IN,IN-cal: el atraso depende del calendario contractual no observado (tramos)
+H-17,H,,2024Q3,64,10,5,7,True,1,1,0,107.99999999999999,107.99999999999999,0.0,6,False,IN,IN-cal: el atraso depende del calendario contractual no observado (tramos)
+H-18,H,,2024Q3,36,6,0,7,True,1,0,0,90.0,0.0,0.0,6,False,ED,ED: baja de cuotas reportadas; sin atraso con pendientes; pago observado
+H-19,H,,2024Q3,46,7,5,7,True,0,0,0,0.0,72.85714285714286,0.0,6,False,SA,"SA: vencimientos observados con pendientes que bajan, sin atraso de 90 dias"
+H-20,H,,2024Q3,69,11,7,7,True,0,0,0,81.81818181818183,81.81818181818183,0.0,6,False,SA,"SA: vencimientos observados con pendientes que bajan, sin atraso de 90 dias"

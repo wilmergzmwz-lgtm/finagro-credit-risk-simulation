@@ -1,0 +1,18 @@
+{
+ "fecha": "2026-10-25T18:58:27",
+ "replicas": 100,
+ "semilla_generacion": "1000 + r",
+ "semilla_algoritmo": "5000 + r",
+ "huellas": {
+  "protocolo_E2.md": "ba0678fbc1180f306bffd73f49f6795109728fdc7f1cf1a12b06d6e367004ad2",
+  "data/v3_e4_config_congelada.json": "4714e34185d317be7bd166ddf2f7e1ad1c44467082457d00393e2d95370a1fb6",
+  "data/v3_e3_base.parquet": "edd55ba0066343c3e7f4bc74caed586ef3fb49e86b4c934a7cb38efba4c7139c",
+  "data/v3_e4_p.parquet": "199363015d8aff61537c45ac69827860173bacc402fafe8780fed7eac8d4e6ad",
+  "data/v3_e4_generador.json": "a926d8e97d339cc80683ab145cf92b2a051653a43961d52db82fcc38ecc5e011",
+  "v3_sim_comun.py": "9ce0ea379a43e4ac6c8cf1beeadb1c41cd639e3a5519cdb1ca6f76b8963b522a",
+  "v3_e4_generador.py": "769aae8951e2d4033b1fc1d2188c6edb9ef9fa24706376fc7b3ebaf12f673d18",
+  "v3_e4_piloto.py": "adb93c06c8401a7c3fc42794cae2756491bf6064a30ed7a6a3a35602ecbd7795",
+  "v3_e5_replicas.py": "e37a7fc8261ad18cf68e30c8d47a5b4ed8d896db41a698a1bb214a6122b28e76",
+  "v3_e5_analisis.py": "f6462f8d481f16569da22b4f89860cf88fd4242cd57f6dcc3e6a430b782ed7f6"
+ }
+}

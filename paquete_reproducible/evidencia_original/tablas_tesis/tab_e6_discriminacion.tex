@@ -1,0 +1,25 @@
+\begin{tabular}{l l r r r r r}
+\toprule
+& & \multicolumn{3}{c}{\textbf{AUC}} & \multicolumn{2}{c}{\textbf{2024Q3}} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-7}
+\textbf{Escenario} & \textbf{Modelo} & \textbf{Entren.} & \textbf{2024Q2} & \textbf{2024Q3} & \textbf{Gini} & \textbf{KS} \\
+\midrule
+M1, 5\,\% & GLM lineal & 0,720 & 0,735 & 0,731 & 0,462 & 0,343 \\
+ & GLM flexible & 0,720 & 0,735 & 0,730 & 0,461 & 0,342 \\
+ & Random Forest & 0,729 & 0,730 & 0,726 & 0,451 & 0,334 \\
+ & XGBoost & 0,723 & 0,734 & 0,730 & 0,460 & 0,340 \\
+ & \textit{Modelo ideal ($p$)} & \textit{0,719} & \textit{0,737} & \textit{0,733} & \textit{0,465} & \textit{0,346} \\
+\midrule
+M2, 5\,\% & GLM lineal & 0,708 & 0,755 & 0,728 & 0,457 & 0,335 \\
+ & GLM flexible & 0,722 & 0,769 & 0,743 & 0,487 & 0,349 \\
+ & Random Forest & 0,734 & 0,762 & 0,736 & 0,472 & 0,340 \\
+ & XGBoost & 0,725 & 0,769 & 0,743 & 0,487 & 0,348 \\
+ & \textit{Modelo ideal ($p$)} & \textit{0,721} & \textit{0,771} & \textit{0,747} & \textit{0,494} & \textit{0,354} \\
+\midrule
+M3, 5\,\% & GLM lineal & 0,682 & 0,695 & 0,687 & 0,375 & 0,290 \\
+ & GLM flexible & 0,686 & 0,699 & 0,692 & 0,384 & 0,301 \\
+ & Random Forest & 0,734 & 0,726 & 0,719 & 0,437 & 0,330 \\
+ & XGBoost & 0,721 & 0,734 & 0,724 & 0,449 & 0,340 \\
+ & \textit{Modelo ideal ($p$)} & \textit{0,718} & \textit{0,740} & \textit{0,730} & \textit{0,460} & \textit{0,345} \\
+\bottomrule
+\end{tabular}

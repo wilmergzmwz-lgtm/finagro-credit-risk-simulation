@@ -1,0 +1,22 @@
+\begin{tabular}{l l r r r r r r}
+\toprule
+& & \multicolumn{2}{c}{\textbf{2024Q2}} & \multicolumn{4}{c}{\textbf{2024Q3}} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-8}
+\textbf{Escenario} & \textbf{Modelo} & \textbf{Intercepto} & \textbf{Pendiente} & \textbf{Intercepto} & \textbf{Pendiente} & \textbf{Brier} & \textbf{Log-loss} \\
+\midrule
+M1, 5\,\% & GLM lineal & 0,007 & 1,01 & $-$0,013 & 1,02 & 0,0413 & 0,1676 \\
+ & GLM flexible & $-$0,008 & 1,02 & $-$0,025 & 1,03 & 0,0413 & 0,1678 \\
+ & Random Forest & 0,006 & 1,08 & $-$0,023 & 1,08 & 0,0413 & 0,1685 \\
+ & XGBoost & 0,008 & 1,03 & $-$0,014 & 1,04 & 0,0413 & 0,1678 \\
+\midrule
+M2, 5\,\% & GLM lineal & 0,022 & 1,05 & 0,009 & 1,02 & 0,0439 & 0,1774 \\
+ & GLM flexible & 0,018 & 1,02 & 0,016 & 1,00 & 0,0433 & 0,1745 \\
+ & Random Forest & $-$0,009 & 1,05 & $-$0,006 & 1,04 & 0,0435 & 0,1757 \\
+ & XGBoost & 0,001 & 1,02 & 0,005 & 1,01 & 0,0433 & 0,1744 \\
+\midrule
+M3, 5\,\% & GLM lineal & 0,031 & 1,02 & 0,027 & 1,03 & 0,0431 & 0,1775 \\
+ & GLM flexible & $-$0,012 & 1,01 & $-$0,012 & 1,03 & 0,0430 & 0,1768 \\
+ & Random Forest & $-$0,002 & 1,13 & $-$0,017 & 1,13 & 0,0421 & 0,1718 \\
+ & XGBoost & 0,007 & 1,04 & $-$0,008 & 1,04 & 0,0418 & 0,1706 \\
+\bottomrule
+\end{tabular}

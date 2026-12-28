@@ -1,0 +1,24 @@
+\begin{tabular}{l l r r r}
+\toprule
+\textbf{Modelo} & \textbf{Configuración} & \textbf{Brier: exceso medio} & \textbf{Exceso máximo} & \textbf{Escenarios} \\
+& & \textbf{sobre la mejor (\%)} & \textbf{(\%)} & \textbf{en que gana} \\
+\midrule
+GLM lineal & $C = 0,01$ & 0,48 & 1,41 & 1 \\
+ & $C = 0,10$ & 0,07 & 0,24 & 2 \\
+ & $C = 1,00$ & 0,00 & 0,01 & 3 \\
+\midrule
+GLM flexible & 5 nodos; $C = 0,1$ & 0,09 & 0,20 & 1 \\
+ & 5 nodos; $C = 1,0$ & 0,05 & 0,10 & 0 \\
+ & 8 nodos; $C = 0,1$ & 0,08 & 0,24 & 1 \\
+ & 8 nodos; $C = 1,0$ & 0,00 & 0,01 & 4 \\
+\midrule
+Random Forest & variables: raíz; hoja: 200 & 2,59 & 4,58 & 0 \\
+ & variables: raíz; hoja: 500 & 3,60 & 5,78 & 0 \\
+ & variables: 30\,\%; hoja: 200 & 0,00 & 0,00 & 6 \\
+ & variables: 30\,\%; hoja: 500 & 0,66 & 1,05 & 0 \\
+\midrule
+XGBoost & profundidad 3 & 0,00 & 0,01 & 5 \\
+ & profundidad 5 & 0,05 & 0,08 & 1 \\
+ & profundidad 7 & 0,13 & 0,18 & 0 \\
+\bottomrule
+\end{tabular}

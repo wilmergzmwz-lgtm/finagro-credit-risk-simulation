@@ -1,0 +1,58 @@
+﻿grupo,clase,casos,n,creditos_estimados,pct,ic95
+positivos de R0 (ponderado),ED,43.0,80.0,26290.0,90.6,
+positivos de R0 (ponderado),AR,0.0,80.0,0.0,0.0,
+positivos de R0 (ponderado),IN,37.0,80.0,2739.0,9.4,
+positivos de R0 (ponderado),SA,0.0,80.0,0.0,0.0,
+negativos de R0 (ponderado),ED,2.0,60.0,6.0,0.0,
+negativos de R0 (ponderado),AR,0.0,60.0,0.0,0.0,
+negativos de R0 (ponderado),IN,22.0,60.0,23911.0,6.3,
+negativos de R0 (ponderado),SA,36.0,60.0,353242.0,93.7,
+positivos de R1 (ponderado),ED,2.0,56.0,6.0,0.0,
+positivos de R1 (ponderado),AR,0.0,56.0,0.0,0.0,
+positivos de R1 (ponderado),IN,54.0,56.0,19143.0,100.0,
+positivos de R1 (ponderado),SA,0.0,56.0,0.0,0.0,
+negativos de R1 (ponderado),ED,43.0,84.0,26290.0,6.8,
+negativos de R1 (ponderado),AR,0.0,84.0,0.0,0.0,
+negativos de R1 (ponderado),IN,5.0,84.0,7506.0,1.9,
+negativos de R1 (ponderado),SA,36.0,84.0,353242.0,91.3,
+positivos de R2 (ponderado),ED,2.0,40.0,6.0,2.0,
+positivos de R2 (ponderado),AR,0.0,40.0,0.0,0.0,
+positivos de R2 (ponderado),IN,38.0,40.0,305.0,98.0,
+positivos de R2 (ponderado),SA,0.0,40.0,0.0,0.0,
+negativos de R2 (ponderado),ED,43.0,100.0,26290.0,6.5,
+negativos de R2 (ponderado),AR,0.0,100.0,0.0,0.0,
+negativos de R2 (ponderado),IN,21.0,100.0,26345.0,6.5,
+negativos de R2 (ponderado),SA,36.0,100.0,353242.0,87.0,
+estrato A,ED,20.0,20.0,,100.0,83.9-100.0
+estrato A,AR,0.0,20.0,,0.0,0.0-16.1
+estrato A,IN,0.0,20.0,,0.0,0.0-16.1
+estrato A,SA,0.0,20.0,,0.0,0.0-16.1
+estrato B,ED,5.0,20.0,,25.0,11.2-46.9
+estrato B,AR,0.0,20.0,,0.0,0.0-16.1
+estrato B,IN,15.0,20.0,,75.0,53.1-88.8
+estrato B,SA,0.0,20.0,,0.0,0.0-16.1
+estrato C,ED,18.0,20.0,,90.0,69.9-97.2
+estrato C,AR,0.0,20.0,,0.0,0.0-16.1
+estrato C,IN,2.0,20.0,,10.0,2.8-30.1
+estrato C,SA,0.0,20.0,,0.0,0.0-16.1
+estrato D,ED,0.0,20.0,,0.0,0.0-16.1
+estrato D,AR,0.0,20.0,,0.0,0.0-16.1
+estrato D,IN,20.0,20.0,,100.0,83.9-100.0
+estrato D,SA,0.0,20.0,,0.0,0.0-16.1
+estrato E,ED,2.0,20.0,,10.0,2.8-30.1
+estrato E,AR,0.0,20.0,,0.0,0.0-16.1
+estrato E,IN,18.0,20.0,,90.0,69.9-97.2
+estrato E,SA,0.0,20.0,,0.0,0.0-16.1
+estrato F,ED,0.0,20.0,,0.0,0.0-16.1
+estrato F,AR,0.0,20.0,,0.0,0.0-16.1
+estrato F,IN,3.0,20.0,,15.0,5.2-36.0
+estrato F,SA,17.0,20.0,,85.0,64.0-94.8
+estrato G,ED,0.0,20.0,,0.0,0.0-16.1
+estrato G,AR,0.0,20.0,,0.0,0.0-16.1
+estrato G,IN,1.0,20.0,,5.0,0.9-23.6
+estrato G,SA,19.0,20.0,,95.0,76.4-99.1
+estrato H,ED,3.0,20.0,,15.0,5.2-36.0
+estrato H,AR,0.0,20.0,,0.0,0.0-16.1
+estrato H,IN,5.0,20.0,,25.0,11.2-46.9
+estrato H,SA,12.0,20.0,,60.0,38.7-78.1
+positivos de R0: intervalo conservador de ED,ED,,,,,74.3-93.7

@@ -1,0 +1,37 @@
+\begin{tabular}{l l r r l r r}
+\toprule
+& & \multicolumn{3}{c}{\textbf{Error de recuperación}} & \multicolumn{2}{c}{\textbf{AUC}} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-7}
+\textbf{Escenario} & \textbf{Par} & \textbf{$\Delta$ (pts.)} & \textbf{Gana 1.\textsuperscript{o}} & \textbf{Lectura} & \textbf{$\Delta$ (pts.)} & \textbf{Lectura} \\
+\midrule
+M1, 5\,\% & GLM flexible $-$ GLM lineal & 0,8 $\pm$ 0,1 & 0\,\% & no clara & $-$0,09 $\pm$ 0,01 & no clara \\
+ & Random Forest $-$ GLM flexible & 4,6 $\pm$ 0,1 & 0\,\% & clara & $-$0,50 $\pm$ 0,03 & no clara \\
+ & XGBoost $-$ GLM flexible & 0,8 $\pm$ 0,1 & 6\,\% & no clara & $-$0,03 $\pm$ 0,02 & no clara \\
+ & XGBoost $-$ Random Forest & $-$3,8 $\pm$ 0,1 & 100\,\% & clara & 0,46 $\pm$ 0,03 & no clara \\
+\midrule
+M1, 10\,\% & GLM flexible $-$ GLM lineal & 0,4 $\pm$ 0,0 & 3\,\% & no clara & $-$0,03 $\pm$ 0,01 & no clara \\
+ & Random Forest $-$ GLM flexible & 4,5 $\pm$ 0,1 & 0\,\% & clara & $-$0,51 $\pm$ 0,02 & no clara \\
+ & XGBoost $-$ GLM flexible & 0,5 $\pm$ 0,0 & 3\,\% & no clara & $-$0,03 $\pm$ 0,01 & no clara \\
+ & XGBoost $-$ Random Forest & $-$4,1 $\pm$ 0,1 & 100\,\% & clara & 0,47 $\pm$ 0,02 & no clara \\
+\midrule
+M2, 5\,\% & GLM flexible $-$ GLM lineal & $-$10,5 $\pm$ 0,1 & 100\,\% & clara & 1,47 $\pm$ 0,06 & clara \\
+ & Random Forest $-$ GLM flexible & 4,5 $\pm$ 0,1 & 0\,\% & clara & $-$0,79 $\pm$ 0,04 & no clara \\
+ & XGBoost $-$ GLM flexible & $-$0,6 $\pm$ 0,1 & 94\,\% & no clara & $-$0,04 $\pm$ 0,02 & no clara \\
+ & XGBoost $-$ Random Forest & $-$5,0 $\pm$ 0,1 & 100\,\% & clara & 0,75 $\pm$ 0,03 & no clara \\
+\midrule
+M2, 10\,\% & GLM flexible $-$ GLM lineal & $-$10,2 $\pm$ 0,1 & 100\,\% & clara & 1,39 $\pm$ 0,03 & clara \\
+ & Random Forest $-$ GLM flexible & 4,9 $\pm$ 0,1 & 0\,\% & clara & $-$0,81 $\pm$ 0,03 & no clara \\
+ & XGBoost $-$ GLM flexible & $-$0,1 $\pm$ 0,0 & 75\,\% & no clara & $-$0,05 $\pm$ 0,01 & no clara \\
+ & XGBoost $-$ Random Forest & $-$5,0 $\pm$ 0,1 & 100\,\% & clara & 0,75 $\pm$ 0,02 & no clara \\
+\midrule
+M3, 5\,\% & GLM flexible $-$ GLM lineal & $-$2,9 $\pm$ 0,1 & 100\,\% & clara & 0,40 $\pm$ 0,03 & no clara \\
+ & Random Forest $-$ GLM flexible & $-$25,4 $\pm$ 0,2 & 100\,\% & clara & 2,88 $\pm$ 0,08 & clara \\
+ & XGBoost $-$ GLM flexible & $-$31,5 $\pm$ 0,1 & 100\,\% & clara & 3,40 $\pm$ 0,06 & clara \\
+ & XGBoost $-$ Random Forest & $-$6,0 $\pm$ 0,2 & 100\,\% & clara & 0,52 $\pm$ 0,04 & no clara \\
+\midrule
+M3, 10\,\% & GLM flexible $-$ GLM lineal & $-$3,4 $\pm$ 0,1 & 100\,\% & clara & 0,32 $\pm$ 0,02 & no clara \\
+ & Random Forest $-$ GLM flexible & $-$28,9 $\pm$ 0,1 & 100\,\% & clara & 3,21 $\pm$ 0,06 & clara \\
+ & XGBoost $-$ GLM flexible & $-$34,0 $\pm$ 0,1 & 100\,\% & clara & 3,74 $\pm$ 0,06 & clara \\
+ & XGBoost $-$ Random Forest & $-$5,2 $\pm$ 0,1 & 100\,\% & clara & 0,53 $\pm$ 0,03 & no clara \\
+\bottomrule
+\end{tabular}

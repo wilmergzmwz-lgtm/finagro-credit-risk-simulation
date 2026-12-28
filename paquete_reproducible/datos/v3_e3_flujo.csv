@@ -1,0 +1,9 @@
+﻿etapa,creditos
+P0 registros en los archivos de desembolsos 2023T1-2024T4,928515
+P1 creditos unicos,928515
+P2 periodo 2023-01-01 a 2024-09-30,835085
+   excluidos por F1 normalizacion,85023
+   excluidos por F2 cadena no agropecuaria,114187
+   excluidos por E1 plazo <= 24 meses,227172
+   excluidos por Q1 calidad de covariables,36
+Poblacion de estudio,408667

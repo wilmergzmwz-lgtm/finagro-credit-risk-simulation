@@ -1,0 +1,13 @@
+﻿concepto,creditos,pct
+Positivos de R0 (denominador),29029,100.0
+Con al menos un reinicio del contador en los 7 cortes,22558,77.71
+   y el evento de R0 ocurre en el corte del reinicio o despues,22443,77.31
+   y ademas R2 = 0,22220,76.54
+Cortes con reinicio entre positivos de R0,22602,100.0
+   la gracia registrada cambia,13149,58.18
+   el saldo de capital baja,13813,61.11
+   las cuotas pendientes no aumentan,22389,99.06
+   el plazo registrado aumenta,353,1.56
+Referencia: cortes sin reinicio (toda la poblacion),2251096,100.0
+   la gracia registrada cambia,3340,0.15
+   el saldo de capital baja,840992,37.36

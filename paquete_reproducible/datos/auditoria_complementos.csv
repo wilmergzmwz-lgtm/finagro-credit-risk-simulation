@@ -1,0 +1,22 @@
+﻿bloque,concepto,valor
+1 tope,cortes evaluados (primeros 7),2679968.0
+1 tope,cortes donde el tope actua (pagadas > vencidas),1301572.0
+1 tope,cortes donde la mora cambia por el tope,0.0
+2 transiciones,sin cambio,1614438.0
+2 transiciones,cambio de plan sin reinicio,636658.0
+2 transiciones,reinicio con cambio de plan,22681.0
+2 transiciones,reinicio sin cambio de plan,3.0
+3 variante de calendario,creditos con calendario del desembolso,347489.0
+3 variante de calendario,creditos con calendario de cada corte,347492.0
+3 variante de calendario,tasa con calendario del desembolso (%),5.862
+3 variante de calendario,tasa con calendario de cada corte (%),5.313
+3 variante de calendario,solo con calendario de cada corte,3.0
+3 variante de calendario,solo con calendario del desembolso,0.0
+3 variante de calendario,incumplido solo con el calendario del desembolso,1909.0
+3 variante de calendario,incumplido solo con el calendario de cada corte,2.0
+3 variante de calendario,incumplido con ambos,18461.0
+4 eventos y salidas,positivos entre los de 7 cortes,20370.0
+4 eventos y salidas,salen antes con >= 90 dias en el ultimo corte,7644.0
+4 eventos y salidas,salen antes con >= 90 dias en algun corte,8659.0
+4 eventos y salidas,tasa con eventos al salir (%),6.897
+4 eventos y salidas,tasa con eventos en algun corte (%),7.147

@@ -1,0 +1,191 @@
+{
+ "beta": {
+  "z_valor": -0.35,
+  "z_plazo": 0.3,
+  "nuevo": 0.4,
+  "pequeno": 0.3,
+  "sustit": 0.2
+ },
+ "sd_cadena": 0.35,
+ "semilla_cadena": 2026,
+ "efecto_cadena": {
+  "Actividades Complementarias": -0.2775928663052647,
+  "Aguacate": 0.0841999492383962,
+  "Algodon": -0.6637142223596729,
+  "Arroz": 0.4885200985380429,
+  "Avicultura": 0.2234031593248753,
+  "Banano": -0.10221661982677721,
+  "Cacao": -0.1091822648665615,
+  "Café": 0.10634237872258433,
+  "Caucho": -0.09368110577151886,
+  "Caña Panelera": -0.07906810140712475,
+  "Caña de Azucar": 0.2520237370031896,
+  "Citricos": 0.18014682202081944,
+  "Flores": -0.022444777471964068,
+  "Forestal": -0.02991679711505168,
+  "Ganaderia Leche": 0.056320712932975595,
+  "Ganado Carne": -0.21490643808161694,
+  "Ganado DP": -0.1413125926296969,
+  "Hortalizas": 0.19189106307224632,
+  "Maiz": -0.04566897759930229,
+  "Mineria": -0.4810491614868532,
+  "Otros Cultivos": -0.16704755187162237,
+  "Otros Frutales": 0.2298175618527382,
+  "Otros Pecuarios": -0.08129897022914728,
+  "Ovinos Caprinos": -0.05205648358271318,
+  "Palma de Aceite": 0.22464281985993342,
+  "Papa": 0.6386136067204025,
+  "Pesquero y Acuicola": -0.24961603515390068,
+  "Platano": 0.47187238470193416,
+  "Porcicultura": -0.43050447136895115,
+  "Tabaco": 0.06124216795913087,
+  "Unidad Campesina": -0.4093353318293352,
+  "Yuca": 0.47301036457646545
+ },
+ "acotamiento": {
+  "valor": {
+   "p005": 14.28551418721001,
+   "p995": 20.72326583694641,
+   "media": 16.393185407582664,
+   "de": 1.066500495466758
+  },
+  "plazo": {
+   "p005": 36.0,
+   "p995": 144.0,
+   "media": 64.89078695132142,
+   "de": 23.7729650084101
+  }
+ },
+ "mecanismos": {
+  "M1": {
+   "k": 0.0
+  },
+  "M2": {
+   "k": 0.5214049532362788,
+   "participacion_no_lineal": 0.5000000000000426,
+   "corr_L_N": -8.538108398232529e-14,
+   "coef_residualizacion": {
+    "const": 2.1420356398677187,
+    "z_valor": -0.7022895425172291,
+    "z_plazo": 0.8415538892389758,
+    "nuevo": -0.0029913439474627238,
+    "pequeno": -0.9604373975907381,
+    "sustit": 0.8251966534014524,
+    "cad_Aguacate": 1.846423948496319,
+    "cad_Algodon": 0.6349871861315803,
+    "cad_Arroz": 0.47339286401318026,
+    "cad_Avicultura": 1.0959572458491884,
+    "cad_Banano": 0.07584051336686509,
+    "cad_Cacao": 3.7686974582591914,
+    "cad_Café": -0.508270244686318,
+    "cad_Caucho": 0.8506250183915884,
+    "cad_Caña Panelera": 0.31646530897723046,
+    "cad_Caña de Azucar": 0.29522745826376695,
+    "cad_Citricos": 1.3346562432175868,
+    "cad_Flores": 0.06768083163326923,
+    "cad_Forestal": 0.9660408265817555,
+    "cad_Ganaderia Leche": -0.40951840139551937,
+    "cad_Ganado Carne": 1.134497667406004,
+    "cad_Ganado DP": -0.41990962777782015,
+    "cad_Hortalizas": 0.10925503647071527,
+    "cad_Maiz": 0.7704527832207324,
+    "cad_Mineria": 1.0913028045824367,
+    "cad_Otros Cultivos": 1.2233952682494413,
+    "cad_Otros Frutales": 0.9764609280526108,
+    "cad_Otros Pecuarios": 0.004906680580858708,
+    "cad_Ovinos Caprinos": -0.3857186328240887,
+    "cad_Palma de Aceite": 1.4202751855821254,
+    "cad_Papa": 0.9917117023182184,
+    "cad_Pesquero y Acuicola": -0.1564753184380607,
+    "cad_Platano": -0.4078032115619823,
+    "cad_Porcicultura": 0.6240355535122484,
+    "cad_Tabaco": 0.5041144917551782,
+    "cad_Unidad Campesina": 2.2340732674397206,
+    "cad_Yuca": 1.5242537227063702
+   }
+  },
+  "M3": {
+   "k": 1.3404268269188588,
+   "participacion_no_lineal": 0.5000000000000148,
+   "corr_L_N": -2.929306052839001e-14,
+   "coef_residualizacion": {
+    "const": 0.2659270952524964,
+    "z_valor": -0.05313068937490144,
+    "z_plazo": 0.30665920911533645,
+    "nuevo": 1.2070320970881694,
+    "pequeno": 0.021752387562197134,
+    "sustit": 0.021491009278081858,
+    "cad_Aguacate": -0.2647426855156103,
+    "cad_Algodon": -0.6568310181124941,
+    "cad_Arroz": -0.19757191034918187,
+    "cad_Avicultura": -0.3024182177036936,
+    "cad_Banano": -0.2887647067965368,
+    "cad_Cacao": -0.29938879222887754,
+    "cad_Café": -0.2286813645869604,
+    "cad_Caucho": -0.20738956521336313,
+    "cad_Caña Panelera": -0.2902309916551639,
+    "cad_Caña de Azucar": -0.18083206280604322,
+    "cad_Citricos": -0.23722291985527763,
+    "cad_Flores": -0.28352799234609716,
+    "cad_Forestal": -0.43640780162994547,
+    "cad_Ganaderia Leche": -0.2576630991461553,
+    "cad_Ganado Carne": -0.3552614796215051,
+    "cad_Ganado DP": -0.3138583204194503,
+    "cad_Hortalizas": -0.27825847265284503,
+    "cad_Maiz": -0.3378098348970683,
+    "cad_Mineria": -0.43052183688049805,
+    "cad_Otros Cultivos": -0.26610274767822667,
+    "cad_Otros Frutales": -0.2375786951134736,
+    "cad_Otros Pecuarios": -0.3021043117066294,
+    "cad_Ovinos Caprinos": -0.30464469819217027,
+    "cad_Palma de Aceite": -0.22578704839114871,
+    "cad_Papa": -0.26101197249121244,
+    "cad_Pesquero y Acuicola": -0.30995171651279263,
+    "cad_Platano": -0.21597397911416968,
+    "cad_Porcicultura": -0.310551143335963,
+    "cad_Tabaco": -0.42059837144416534,
+    "cad_Unidad Campesina": 0.00606303460561778,
+    "cad_Yuca": -0.5178485660036783
+   }
+  }
+ },
+ "escenarios": {
+  "M1_p05": {
+   "mecanismo": "M1",
+   "frecuencia": 0.05,
+   "eta": 1.608314011754462,
+   "alpha": -3.961238553480115
+  },
+  "M1_p10": {
+   "mecanismo": "M1",
+   "frecuencia": 0.1,
+   "eta": 1.6193081630004849,
+   "alpha": -3.1846701281366205
+  },
+  "M2_p05": {
+   "mecanismo": "M2",
+   "frecuencia": 0.05,
+   "eta": 0.9586011431398485,
+   "alpha": -3.654443867382113
+  },
+  "M2_p10": {
+   "mecanismo": "M2",
+   "frecuencia": 0.1,
+   "eta": 1.0403379271728743,
+   "alpha": -2.9034556758123995
+  },
+  "M3_p05": {
+   "mecanismo": "M3",
+   "frecuencia": 0.05,
+   "eta": 0.9888320616015023,
+   "alpha": -3.669283131747657
+  },
+  "M3_p10": {
+   "mecanismo": "M3",
+   "frecuencia": 0.1,
+   "eta": 1.045564944789411,
+   "alpha": -2.9106830498324086
+  }
+ },
+ "auc_objetivo": 0.72
+}

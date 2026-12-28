@@ -1,0 +1,39 @@
+ARCHIVOS DE FINAGRO
+===================
+
+Esta carpeta debe contener los 22 archivos públicos de microdatos de crédito de FINAGRO que usa la
+tesis. No se incluyen en el paquete por su tamaño (unos 8 GB). Solo se necesitan para el modo
+'recalcular' del notebook. El modo 'cargar' funciona sin ellos.
+
+Dónde descargarlos
+------------------
+https://www.finagro.com.co/estadisticas/microdatos/credito
+
+  - Desembolsos de crédito: 8 archivos trimestrales, 2023T1 a 2024T4
+    (por ejemplo Desembolsos_Crédito_2023T1.csv)
+  - Saldos de cartera: 14 archivos trimestrales, 2023T1 a 2026T2
+    (por ejemplo Saldos_Cartera_2023T1.csv)
+
+Fechas de descarga de los archivos que usó la tesis: desembolsos, entre el 25 de marzo y el 12 de
+abril de 2026; saldos 2023T1-2025T4, entre el 10 y el 12 de abril de 2026; saldos 2026T1-2026T2, el
+14 de septiembre de 2026.
+
+Cómo colocarlos
+---------------
+  - Descomprima los archivos si se descargan en .zip. Pueden quedar aquí o en subcarpetas.
+  - El nombre puede variar: basta con que empiece por "Desembolsos" o "Saldos" y termine en el
+    trimestre, por ejemplo ..._2023T1.csv (no se distinguen mayúsculas). Los trimestres que el
+    estudio no usa se ignoran.
+  - No debe haber dos archivos del mismo tipo para el mismo trimestre.
+  - Los archivos oficiales vienen en UTF-16. Si se abrieron y guardaron de nuevo en UTF-8 o Latin-1,
+    también se leen, siempre que conserven la coma como separador y la columna id_credito.
+  - Si prefiere dejarlos en otra carpeta, defina la variable de entorno FINAGRO_DATOS con esa ruta
+    antes de abrir el notebook. En Windows (PowerShell):  $env:FINAGRO_DATOS = "D:\microdatos"
+
+Cómo comprobar que son los mismos archivos
+------------------------------------------
+Desde la carpeta codigo/:   python verificar_huellas.py --finagro
+
+El script compara cada archivo con su huella SHA-256, guardada en datos/finagro_sha256.csv. Si FINAGRO
+publicó una revisión de algún archivo, la huella no coincide. En ese caso los conteos de la auditoría
+y de la base pueden cambiar.
